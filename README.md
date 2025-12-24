@@ -6,7 +6,6 @@
 ## Connect with me :
 [<img target="_blank" align="left" alt="linkedin | LinkedIn" width="36px" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />][linkedin]
 [<img align="left" alt="twitter | Twitter" width="36px" src="https://logodownload.org/wp-content/uploads/2014/09/twitter-logo-.png" />][twitter]
-[<img align="left" alt="stackOverflow | StackOverflow" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Stack_Overflow_icon.svg/512px-Stack_Overflow_icon.svg.png?20190716190036" />][stackOverlow]
 [<img align="left" alt="patika | Patika" width="36px" src="https://global-uploads.webflow.com/6097e0eca1e87557da031fef/609859a191abe5d64b17fed3_Patika%20logo.png" />][patika]
 
 <br/>
@@ -25,7 +24,6 @@
  ## Tools :
  [<img align="left" alt="twitter | Twitter" width="36px" src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" />][spring]
  [<img target="_blank" align="left" alt="selenium | Selenium" width="36px" src="https://avatars0.githubusercontent.com/u/983927?v=3&s=400" />][selenium]
- [<img align="left" alt="css | CSS" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/CSS3_logo.svg/1024px-CSS3_logo.svg.png" />][css]
  [<img align="left" alt="react | React" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" />][react]
  [<img align="left" alt=".net | .NET" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Microsoft_.NET_logo.svg/2048px-Microsoft_.NET_logo.svg.png" />][.net]
 
