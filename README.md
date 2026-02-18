@@ -5,8 +5,6 @@
 
 ## Connect with me :
 [<img target="_blank" align="left" alt="linkedin | LinkedIn" width="36px" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />][linkedin]
-[<img align="left" alt="twitter | Twitter" width="36px" src="https://logodownload.org/wp-content/uploads/2014/09/twitter-logo-.png" />][twitter]
-[<img align="left" alt="patika | Patika" width="36px" src="https://global-uploads.webflow.com/6097e0eca1e87557da031fef/609859a191abe5d64b17fed3_Patika%20logo.png" />][patika]
 
 <br/>
 <br/>
@@ -14,7 +12,6 @@
 ## Languages :
 [<img target="_blank" align="left" alt="java | Java" width="36px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" />][java]
 [<img target="_blank" align="left" alt="javascript | Javascript" width="36px" src="https://cdn.worldvectorlogo.com/logos/c--4.svg" />][c#]
-[<img target="_blank" align="left" alt="html | HTML" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" />][html]
 [<img target="_blank" align="left" alt="javascript | Javascript" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" />][javascript]
 [<img target="_blank" align="left" alt="javascript | Javascript" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" />][typescript]
 
