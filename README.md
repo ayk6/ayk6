@@ -22,7 +22,7 @@
  [<img align="left" alt="twitter | Twitter" width="36px" src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" />][spring]
  [<img target="_blank" align="left" alt="selenium | Selenium" width="36px" src="https://avatars0.githubusercontent.com/u/983927?v=3&s=400" />][selenium]
  [<img align="left" alt="react | React" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" />][react]
- [<img align="left" alt=".net | .NET" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Microsoft_.NET_logo.svg/2048px-Microsoft_.NET_logo.svg.png" />][.net]
+ [<img align="left" alt=".net | .NET" width="36px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/.NET_Core_Logo.svg/3840px-.NET_Core_Logo.svg.png" />][.net]
 
  [linkedin]:  https://www.linkedin.com/in/ahmetykaraca/ 
 [hackerRank]: https://www.hackerrank.com/aykaraca 
